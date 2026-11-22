@@ -112,7 +112,7 @@
                 "open_issues": 3248,
                 "owner": "gravitational",
                 "repo": "teleport",
-                "stars": 21124,
+                "stars": 21126,
                 "topics": [
                   "audit",
                   "bastion",
@@ -201,7 +201,7 @@
                 "open_issues": 16,
                 "owner": "shellhub-io",
                 "repo": "shellhub",
-                "stars": 2250,
+                "stars": 2249,
                 "topics": [
                   "cloud-computing",
                   "embedded",
@@ -430,7 +430,7 @@
                 "open_issues": 196,
                 "owner": "sshuttle",
                 "repo": "sshuttle",
-                "stars": 13673,
+                "stars": 13675,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -451,7 +451,7 @@
                 "open_issues": 63,
                 "owner": "libfuse",
                 "repo": "sshfs",
-                "stars": 7756,
+                "stars": 7758,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -469,10 +469,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-10-27T21:07:56Z",
-                "open_issues": 51,
+                "open_issues": 50,
                 "owner": "yrutschle",
                 "repo": "sslh",
-                "stars": 5127,
+                "stars": 5128,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -925,10 +925,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-11-16T12:08:14Z",
-                "open_issues": 318,
+                "open_issues": 319,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190716,
+                "stars": 190776,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -1019,7 +1019,7 @@
                 "open_issues": 30,
                 "owner": "xxh",
                 "repo": "xxh",
-                "stars": 6133,
+                "stars": 6134,
                 "topics": [
                   "awesome",
                   "awesome-ssh",
@@ -1203,10 +1203,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-19T21:15:12Z",
-                "open_issues": 881,
+                "open_issues": 883,
                 "owner": "ansible",
                 "repo": "ansible",
-                "stars": 71536,
+                "stars": 71598,
                 "topics": [
                   "ansible",
                   "python"
@@ -1252,7 +1252,7 @@
                 "language": "Python",
                 "license": "LGPL-2.1",
                 "last_commit": "2026-11-19T15:22:02Z",
-                "open_issues": 13,
+                "open_issues": 15,
                 "owner": "ParallelSSH",
                 "repo": "parallel-ssh",
                 "stars": 1288,
@@ -1392,8 +1392,8 @@
                 "id": 35494746,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T17:04:52Z",
-                "open_issues": 64,
+                "last_commit": "2026-11-22T07:50:46Z",
+                "open_issues": 60,
                 "owner": "cowrie",
                 "repo": "cowrie",
                 "stars": 6689,
@@ -1455,7 +1455,7 @@
                 "open_issues": 17,
                 "owner": "jaksi",
                 "repo": "sshesame",
-                "stars": 1776,
+                "stars": 1777,
                 "topics": [
                   "go",
                   "golang",
@@ -1531,7 +1531,7 @@
                 "open_issues": 159,
                 "owner": "yudai",
                 "repo": "gotty",
-                "stars": 19557,
+                "stars": 19558,
                 "topics": [
                   "browser",
                   "go",
@@ -1561,7 +1561,7 @@
                 "open_issues": 136,
                 "owner": "tsl0922",
                 "repo": "ttyd",
-                "stars": 12662,
+                "stars": 12668,
                 "topics": [
                   "openwrt",
                   "ssl",
@@ -1608,7 +1608,7 @@
                 "open_issues": 63,
                 "owner": "pkg",
                 "repo": "sftp",
-                "stars": 1668,
+                "stars": 1669,
                 "topics": [
                   "go",
                   "sftp"
@@ -1706,7 +1706,7 @@
                 "open_issues": 116,
                 "owner": "mscdex",
                 "repo": "ssh2",
-                "stars": 5826,
+                "stars": 5827,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1734,7 +1734,7 @@
                 "open_issues": 1214,
                 "owner": "paramiko",
                 "repo": "paramiko",
-                "stars": 9906,
+                "stars": 9907,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1758,8 +1758,8 @@
                 "id": 231339,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-14T03:13:45Z",
-                "open_issues": 47,
+                "last_commit": "2026-11-21T21:11:58Z",
+                "open_issues": 46,
                 "owner": "net-ssh",
                 "repo": "net-ssh",
                 "stars": 1024,
@@ -1774,7 +1774,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T08:22:42.040Z",
+    "last_updated": "2026-11-22T08:14:05.827Z",
     "original_repository_info": {
       "archived": false,
       "description": ":computer: A curated list of SSH resources.",
@@ -1786,7 +1786,7 @@
       "open_issues": 54,
       "owner": "moul",
       "repo": "awesome-ssh",
-      "stars": 2876,
+      "stars": 2877,
       "topics": [
         "awesome",
         "awesome-list",
