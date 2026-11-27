@@ -15,11 +15,11 @@
             "id": 3049190,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-25T08:30:59Z",
-            "open_issues": 112,
+            "last_commit": "2026-11-26T16:33:33Z",
+            "open_issues": 111,
             "owner": "moul",
             "repo": "assh",
-            "stars": 3228,
+            "stars": 3229,
             "topics": [
               "automation",
               "config",
@@ -109,10 +109,10 @@
                 "language": "Go",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-26T02:46:01Z",
-                "open_issues": 3252,
+                "open_issues": 3253,
                 "owner": "gravitational",
                 "repo": "teleport",
-                "stars": 21146,
+                "stars": 21149,
                 "topics": [
                   "audit",
                   "bastion",
@@ -150,11 +150,11 @@
                 "id": 27796175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-26T03:33:18Z",
+                "last_commit": "2026-11-26T18:30:27Z",
                 "open_issues": 54,
                 "owner": "shazow",
                 "repo": "ssh-chat",
-                "stars": 5921,
+                "stars": 5923,
                 "topics": [
                   "chat",
                   "server",
@@ -197,8 +197,8 @@
                 "id": 187078631,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T19:17:09Z",
-                "open_issues": 18,
+                "last_commit": "2026-11-27T08:01:41Z",
+                "open_issues": 17,
                 "owner": "shellhub-io",
                 "repo": "shellhub",
                 "stars": 2251,
@@ -426,11 +426,11 @@
                 "id": 24043280,
                 "language": "Python",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-25T21:21:50Z",
+                "last_commit": "2026-11-27T01:05:35Z",
                 "open_issues": 195,
                 "owner": "sshuttle",
                 "repo": "sshuttle",
-                "stars": 13680,
+                "stars": 13683,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -451,7 +451,7 @@
                 "open_issues": 63,
                 "owner": "libfuse",
                 "repo": "sshfs",
-                "stars": 7759,
+                "stars": 7763,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -535,7 +535,7 @@
                 "open_issues": 21,
                 "owner": "tg123",
                 "repo": "sshpiper",
-                "stars": 1353,
+                "stars": 1355,
                 "topics": [
                   "auditing",
                   "azuread",
@@ -924,11 +924,11 @@
                 "id": 291137,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-25T14:15:07Z",
-                "open_issues": 193,
+                "last_commit": "2026-11-26T15:29:17Z",
+                "open_issues": 185,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190902,
+                "stars": 190939,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -1019,7 +1019,7 @@
                 "open_issues": 30,
                 "owner": "xxh",
                 "repo": "xxh",
-                "stars": 6135,
+                "stars": 6136,
                 "topics": [
                   "awesome",
                   "awesome-ssh",
@@ -1203,10 +1203,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T22:23:32Z",
-                "open_issues": 890,
+                "open_issues": 892,
                 "owner": "ansible",
                 "repo": "ansible",
-                "stars": 71629,
+                "stars": 71666,
                 "topics": [
                   "ansible",
                   "python"
@@ -1255,7 +1255,7 @@
                 "open_issues": 16,
                 "owner": "ParallelSSH",
                 "repo": "parallel-ssh",
-                "stars": 1289,
+                "stars": 1290,
                 "topics": [
                   "aio",
                   "async",
@@ -1392,11 +1392,11 @@
                 "id": 35494746,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T10:55:09Z",
+                "last_commit": "2026-11-27T05:47:13Z",
                 "open_issues": 64,
                 "owner": "cowrie",
                 "repo": "cowrie",
-                "stars": 6707,
+                "stars": 6721,
                 "topics": [
                   "attacker",
                   "cowrie",
@@ -1455,7 +1455,7 @@
                 "open_issues": 17,
                 "owner": "jaksi",
                 "repo": "sshesame",
-                "stars": 1777,
+                "stars": 1779,
                 "topics": [
                   "go",
                   "golang",
@@ -1561,7 +1561,7 @@
                 "open_issues": 142,
                 "owner": "tsl0922",
                 "repo": "ttyd",
-                "stars": 12683,
+                "stars": 12688,
                 "topics": [
                   "openwrt",
                   "ssl",
@@ -1734,7 +1734,7 @@
                 "open_issues": 1215,
                 "owner": "paramiko",
                 "repo": "paramiko",
-                "stars": 9916,
+                "stars": 9917,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1774,7 +1774,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T09:40:22.339Z",
+    "last_updated": "2026-11-27T09:45:32.996Z",
     "original_repository_info": {
       "archived": false,
       "description": ":computer: A curated list of SSH resources.",
