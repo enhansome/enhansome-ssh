@@ -19,7 +19,7 @@
             "open_issues": 111,
             "owner": "moul",
             "repo": "assh",
-            "stars": 3229,
+            "stars": 3228,
             "topics": [
               "automation",
               "config",
@@ -112,7 +112,7 @@
                 "open_issues": 3251,
                 "owner": "gravitational",
                 "repo": "teleport",
-                "stars": 21151,
+                "stars": 21153,
                 "topics": [
                   "audit",
                   "bastion",
@@ -150,11 +150,11 @@
                 "id": 27796175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:30:27Z",
-                "open_issues": 54,
+                "last_commit": "2026-11-29T01:11:39Z",
+                "open_issues": 55,
                 "owner": "shazow",
                 "repo": "ssh-chat",
-                "stars": 5923,
+                "stars": 5921,
                 "topics": [
                   "chat",
                   "server",
@@ -409,7 +409,7 @@
                 "open_issues": 0,
                 "owner": "inconshreveable",
                 "repo": "ngrok",
-                "stars": 24371,
+                "stars": 24370,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -426,11 +426,11 @@
                 "id": 24043280,
                 "language": "Python",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-27T01:05:35Z",
-                "open_issues": 196,
+                "last_commit": "2026-11-28T20:32:16Z",
+                "open_issues": 194,
                 "owner": "sshuttle",
                 "repo": "sshuttle",
-                "stars": 13685,
+                "stars": 13687,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -447,11 +447,11 @@
                 "id": 48388286,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-14T10:12:43Z",
-                "open_issues": 63,
+                "last_commit": "2026-11-28T10:12:45Z",
+                "open_issues": 64,
                 "owner": "libfuse",
                 "repo": "sshfs",
-                "stars": 7764,
+                "stars": 7765,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -704,11 +704,11 @@
                 "id": 275123,
                 "language": "Perl",
                 "license": null,
-                "last_commit": "2026-04-28T20:19:11Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-28T10:58:10Z",
+                "open_issues": 28,
                 "owner": "duncs",
                 "repo": "clusterssh",
-                "stars": 990,
+                "stars": 988,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -801,7 +801,7 @@
                 "open_issues": 2,
                 "owner": "benjojo",
                 "repo": "totp-ssh-fluxer",
-                "stars": 945,
+                "stars": 944,
                 "topics": [
                   "iptables",
                   "obscurity",
@@ -919,16 +919,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
                 "homepage": "https://ohmyz.sh",
                 "id": 291137,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:26:18Z",
+                "last_commit": "2026-11-28T22:03:57Z",
                 "open_issues": 113,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190883,
+                "stars": 190877,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -1019,7 +1019,7 @@
                 "open_issues": 30,
                 "owner": "xxh",
                 "repo": "xxh",
-                "stars": 6136,
+                "stars": 6137,
                 "topics": [
                   "awesome",
                   "awesome-ssh",
@@ -1080,7 +1080,7 @@
                 "id": 69577195,
                 "language": "Rust",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T08:55:51Z",
+                "last_commit": "2026-11-28T11:26:26Z",
                 "open_issues": 0,
                 "owner": "ssh-vault",
                 "repo": "ssh-vault",
@@ -1203,10 +1203,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T22:23:32Z",
-                "open_issues": 894,
+                "open_issues": 897,
                 "owner": "ansible",
                 "repo": "ansible",
-                "stars": 71574,
+                "stars": 71567,
                 "topics": [
                   "ansible",
                   "python"
@@ -1321,8 +1321,8 @@
                 "id": 8083731,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T02:52:35Z",
-                "open_issues": 130,
+                "last_commit": "2026-11-28T19:08:57Z",
+                "open_issues": 129,
                 "owner": "Loophole-LLC",
                 "repo": "Bastillion",
                 "stars": 3559,
@@ -1392,11 +1392,11 @@
                 "id": 35494746,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T05:47:13Z",
-                "open_issues": 64,
+                "last_commit": "2026-11-29T00:53:38Z",
+                "open_issues": 63,
                 "owner": "cowrie",
                 "repo": "cowrie",
-                "stars": 6725,
+                "stars": 6731,
                 "topics": [
                   "attacker",
                   "cowrie",
@@ -1455,7 +1455,7 @@
                 "open_issues": 17,
                 "owner": "jaksi",
                 "repo": "sshesame",
-                "stars": 1779,
+                "stars": 1780,
                 "topics": [
                   "go",
                   "golang",
@@ -1604,11 +1604,11 @@
                 "id": 14132192,
                 "language": "Go",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-24T14:11:21Z",
-                "open_issues": 64,
+                "last_commit": "2026-11-28T21:23:09Z",
+                "open_issues": 65,
                 "owner": "pkg",
                 "repo": "sftp",
-                "stars": 1671,
+                "stars": 1672,
                 "topics": [
                   "go",
                   "sftp"
@@ -1706,7 +1706,7 @@
                 "open_issues": 118,
                 "owner": "mscdex",
                 "repo": "ssh2",
-                "stars": 5830,
+                "stars": 5832,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1774,7 +1774,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:58:14.695Z",
+    "last_updated": "2026-11-29T08:53:51.914Z",
     "original_repository_info": {
       "archived": false,
       "description": ":computer: A curated list of SSH resources.",
