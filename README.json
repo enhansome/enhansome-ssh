@@ -15,7 +15,7 @@
             "id": 3049190,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:33:33Z",
+            "last_commit": "2026-11-30T21:55:14Z",
             "open_issues": 111,
             "owner": "moul",
             "repo": "assh",
@@ -109,10 +109,10 @@
                 "language": "Go",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-26T02:46:01Z",
-                "open_issues": 3253,
+                "open_issues": 3254,
                 "owner": "gravitational",
                 "repo": "teleport",
-                "stars": 21154,
+                "stars": 21155,
                 "topics": [
                   "audit",
                   "bastion",
@@ -150,11 +150,11 @@
                 "id": 27796175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T03:50:23Z",
+                "last_commit": "2026-11-30T17:00:05Z",
                 "open_issues": 55,
                 "owner": "shazow",
                 "repo": "ssh-chat",
-                "stars": 5921,
+                "stars": 5922,
                 "topics": [
                   "chat",
                   "server",
@@ -180,7 +180,7 @@
                 "open_issues": 10,
                 "owner": "FiloSottile",
                 "repo": "whoami.filippo.io",
-                "stars": 2370,
+                "stars": 2371,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -197,8 +197,8 @@
                 "id": 187078631,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T02:27:28Z",
-                "open_issues": 18,
+                "last_commit": "2026-12-01T14:54:57Z",
+                "open_issues": 16,
                 "owner": "shellhub-io",
                 "repo": "shellhub",
                 "stars": 2253,
@@ -426,11 +426,11 @@
                 "id": 24043280,
                 "language": "Python",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-28T20:32:16Z",
+                "last_commit": "2026-12-01T00:34:39Z",
                 "open_issues": 194,
                 "owner": "sshuttle",
                 "repo": "sshuttle",
-                "stars": 13688,
+                "stars": 13692,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -451,7 +451,7 @@
                 "open_issues": 64,
                 "owner": "libfuse",
                 "repo": "sshfs",
-                "stars": 7766,
+                "stars": 7770,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -531,11 +531,11 @@
                 "id": 27552826,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T00:30:12Z",
-                "open_issues": 20,
+                "last_commit": "2026-11-30T19:13:11Z",
+                "open_issues": 24,
                 "owner": "tg123",
                 "repo": "sshpiper",
-                "stars": 1355,
+                "stars": 1359,
                 "topics": [
                   "auditing",
                   "azuread",
@@ -626,7 +626,7 @@
                 "open_issues": 22,
                 "owner": "moul",
                 "repo": "quicssh",
-                "stars": 867,
+                "stars": 866,
                 "topics": [
                   "cli",
                   "daemon",
@@ -925,10 +925,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-11-29T17:09:44Z",
-                "open_issues": 112,
+                "open_issues": 115,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190927,
+                "stars": 191012,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -1080,7 +1080,7 @@
                 "id": 69577195,
                 "language": "Rust",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T11:26:26Z",
+                "last_commit": "2026-11-30T14:47:06Z",
                 "open_issues": 0,
                 "owner": "ssh-vault",
                 "repo": "ssh-vault",
@@ -1202,11 +1202,11 @@
                 "id": 3638964,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-23T22:23:32Z",
-                "open_issues": 897,
+                "last_commit": "2026-12-01T16:14:36Z",
+                "open_issues": 894,
                 "owner": "ansible",
                 "repo": "ansible",
-                "stars": 71615,
+                "stars": 71667,
                 "topics": [
                   "ansible",
                   "python"
@@ -1325,7 +1325,7 @@
                 "open_issues": 132,
                 "owner": "Loophole-LLC",
                 "repo": "Bastillion",
-                "stars": 3559,
+                "stars": 3558,
                 "topics": [
                   "bastion-host",
                   "devops",
@@ -1392,11 +1392,11 @@
                 "id": 35494746,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T09:40:42Z",
-                "open_issues": 57,
+                "last_commit": "2026-11-30T10:24:47Z",
+                "open_issues": 60,
                 "owner": "cowrie",
                 "repo": "cowrie",
-                "stars": 6738,
+                "stars": 6751,
                 "topics": [
                   "attacker",
                   "cowrie",
@@ -1434,7 +1434,7 @@
                 "open_issues": 29,
                 "owner": "arthepsy",
                 "repo": "ssh-audit",
-                "stars": 2989,
+                "stars": 2990,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1558,10 +1558,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-24T09:21:49Z",
-                "open_issues": 146,
+                "open_issues": 149,
                 "owner": "tsl0922",
                 "repo": "ttyd",
-                "stars": 12697,
+                "stars": 12704,
                 "topics": [
                   "openwrt",
                   "ssl",
@@ -1604,8 +1604,8 @@
                 "id": 14132192,
                 "language": "Go",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T21:23:09Z",
-                "open_issues": 66,
+                "last_commit": "2026-12-01T17:24:15Z",
+                "open_issues": 63,
                 "owner": "pkg",
                 "repo": "sftp",
                 "stars": 1672,
@@ -1734,7 +1734,7 @@
                 "open_issues": 1217,
                 "owner": "paramiko",
                 "repo": "paramiko",
-                "stars": 9920,
+                "stars": 9922,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1762,7 +1762,7 @@
                 "open_issues": 45,
                 "owner": "net-ssh",
                 "repo": "net-ssh",
-                "stars": 1025,
+                "stars": 1026,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:58:22.722Z"
@@ -1774,7 +1774,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T09:59:27.612Z",
+    "last_updated": "2026-12-01T17:31:20.905Z",
     "original_repository_info": {
       "archived": false,
       "description": ":computer: A curated list of SSH resources.",
